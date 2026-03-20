@@ -28,12 +28,12 @@ Console.ResetColor();
 static int ReadOperand(string title)
 {
     Console.Write($"{title}: ");
-    int a;
-    while (!int.TryParse(Console.ReadLine(), out a))
+    int operand;
+    while (!int.TryParse(Console.ReadLine(), out operand))
     {
         Console.WriteLine($"FEHLER: {title} ist keine Zahl");
         Console.Write($"{title}: ");
     }
 
-    return a;
+    return operand;
 }
